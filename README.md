@@ -7,7 +7,7 @@ We worked on 2 main projects and one of them is the official FGC 2025 game VR si
 This project mainly aimed at training the traveling team for the official game.
 
 # Technical Contributions
-I was responsible for the flow of the game including the scoring system, Biodiversity Units emission from the containers (multi-colored small balls), barriers mechanisms, Biodiversity launching mechanism, physics based robots movements and game optimisation
+I was responsible for the flow of the simulation including the scoring system, Biodiversity Units emission from the containers (multi-colored small balls), barriers mechanisms, Biodiversity units' launching mechanism, physics based robots movements and game optimisation.
 
 # Additional Notes
 The project contains uniquely my contribution to the VR Simulation subteam.
