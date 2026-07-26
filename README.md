@@ -9,7 +9,7 @@ This project mainly aimed at training the traveling team for the official game.
 # Technical Contributions
 I was responsible for the flow of the game including the scoring system, Biodiversity Units emission from the containers (multi-colored small balls), barriers mechanisms, Biodiversity launching mechanism, physics based robots movements and game optimisation
 
-# Additional Remarks
+# Additional Notes
 The project contains uniquely my contribution to the VR Simulation subteam.
 The main character present in the simulation is a simple car not the official robot built by the Building subteam of team Tunisia for optimisation purposes.
 You can control the game through the keyboard not through the VR joysticks.
